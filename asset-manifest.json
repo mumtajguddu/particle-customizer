@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/particle-customizer/static/css/main.c69420b1.css",
+    "main.js": "/particle-customizer/static/js/main.2753b087.js",
+    "index.html": "/particle-customizer/index.html",
+    "main.c69420b1.css.map": "/particle-customizer/static/css/main.c69420b1.css.map",
+    "main.2753b087.js.map": "/particle-customizer/static/js/main.2753b087.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.c69420b1.css",
+    "static/js/main.2753b087.js"
+  ]
+}
